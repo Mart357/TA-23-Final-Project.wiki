@@ -1,2 +1,1 @@
-## Tere tulemast Märt Pors Wikisse!
-
+## Kivitoodete tootmisega tegeleva ettevõtte koduleht
